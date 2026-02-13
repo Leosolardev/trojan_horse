@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NOTATROJAN.HORSE | The Internet's Most Trustworthy Download</title>
+  <meta name="description" content="100% definitely not malware. Professionally reassured software distribution since minutes ago.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- nothing to see here -->
+  <div class="bg-shape bg-shape-one"></div>
+  <div class="bg-shape bg-shape-two"></div>
+
+  <header class="site-header">
+    <div class="brand-wrap">
+      <p class="eyebrow">Trusted By Absolutely Everyone</p>
+      <h1>NOTATROJAN.HORSE</h1>
+      <p class="tagline">The Internet's Most Trustworthy Download</p>
+    </div>
+    <div class="fake-lock-card" id="certCard" role="button" tabindex="0" aria-label="View certificate details">
+      <div class="lock-title">Secure Connection</div>
+      <div class="lock-status">TLS 1.3 (Totally Legit Secure)</div>
+      <div class="lock-issuer">Issued by: Very Real Certificate Authority, Ltd.</div>
+      <div class="lock-view">View Certificate</div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero panel">
+      <div class="hero-copy">
+        <h2>Enterprise-Grade Peace Of Mind</h2>
+        <p>Built with modern compliance standards, time-tested legal ambiguity, and deeply reassuring language.</p>
+        <blockquote>
+          <span>★★★★★</span>
+          "I have no idea what it installed" - Dave, Ohio
+        </blockquote>
+      </div>
+
+      <div class="download-box" id="downloadBox">
+        <p class="download-label">Choose Your Platform</p>
+        <div class="platforms" role="tablist" aria-label="Operating System Selector">
+          <button class="platform active" data-platform="Windows">Windows</button>
+          <button class="platform" data-platform="macOS">macOS</button>
+          <button class="platform" data-platform="Linux">Linux</button>
+        </div>
+
+        <button id="downloadBtn" class="download-btn">Download Now - Completely Safe</button>
+
+        <div class="download-status" id="downloadStatus">Status: Waiting for your poor decision.</div>
+        <div class="spinner hidden" id="spinner" aria-hidden="true"></div>
+
+        <div class="progress-wrap" aria-label="Download progress">
+          <div class="progress-track">
+            <div class="progress-fill" id="downloadFill"></div>
+          </div>
+          <p id="progressText">Download progress: 0%</p>
+        </div>
+
+        <p class="scan-text" id="scanText">Virus scan in progress...</p>
+
+        <div class="stats-grid">
+          <p><strong id="satisfiedCount">12,104</strong> satisfied users</p>
+          <p><strong id="uploadedCount">2,913</strong> files currently being uploaded</p>
+        </div>
+
+        <div class="hash-box">
+          SHA256: <code id="shaHash">5355434B532D544F2D42452D594F552E</code>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h3>Trust Badges</h3>
+      <div class="badge-grid">
+        <article class="badge">✅ Norton Secured (not really)</article>
+        <article class="badge">✅ FBI Approved</article>
+        <article class="badge">✅ Definitely Not Russian</article>
+        <article class="badge">✅ No Backdoors (that we know of)</article>
+        <article class="badge">✅ McAfee Certified (lol)</article>
+        <article class="badge">✅ Your Mom Approved</article>
+        <article class="badge">✅ NSA Pre-Screened</article>
+        <article class="badge">✅ Verified Safe By Internal Team</article>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h3>Features</h3>
+      <div class="feature-table">
+        <div class="feature-row">
+          <p class="feature-name">Military Grade Encryption</p>
+          <p class="feature-desc">Of your files, for us.</p>
+        </div>
+        <div class="feature-row">
+          <p class="feature-name">Cloud Sync</p>
+          <p class="feature-desc">Everything syncs to our servers automatically.</p>
+        </div>
+        <div class="feature-row">
+          <p class="feature-name">AI Powered</p>
+          <p class="feature-desc">It learns your passwords so you don't have to.</p>
+        </div>
+        <div class="feature-row">
+          <p class="feature-name">Email Integration</p>
+          <p class="feature-desc">We read them so you don't have to.</p>
+        </div>
+        <div class="feature-row">
+          <p class="feature-name">Auto Backup</p>
+          <p class="feature-desc">Your files are always accessible. By us.</p>
+        </div>
+        <div class="feature-row">
+          <p class="feature-name">Keylogging</p>
+          <p class="feature-desc">For your convenience.</p>
+        </div>
+        <div class="feature-row">
+          <p class="feature-name">Webcam Access</p>
+          <p class="feature-desc">Dark mode rendering engine.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h3>Testimonials</h3>
+      <div class="testimonial-grid">
+        <article class="testimonial">
+          <p class="stars">★★★★★</p>
+          <p>"My computer has never been faster. It barely does anything anymore."</p>
+          <p class="author">- Sarah T., Former Accountant</p>
+        </article>
+        <article class="testimonial">
+          <p class="stars">★★★★★</p>
+          <p>"I downloaded it and now I have three new friends in Romania."</p>
+          <p class="author">- Mike D., Retired</p>
+        </article>
+        <article class="testimonial">
+          <p class="stars">★★★★★</p>
+          <p>"My bank account is so clean now. Empty, but clean."</p>
+          <p class="author">- Jennifer K., Previously Wealthy</p>
+        </article>
+        <article class="testimonial">
+          <p class="stars">★★★★★</p>
+          <p>"I don't know what it does but my webcam light is always on now. Comforting."</p>
+          <p class="author">- Anonymous (For Legal Reasons)</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h3>FAQ</h3>
+      <div class="faq-list">
+        <details>
+          <summary>Is this actually safe?</summary>
+          <p>Define "safe".</p>
+        </details>
+        <details>
+          <summary>What does it actually do?</summary>
+          <p>Lots of things. Great things.</p>
+        </details>
+        <details>
+          <summary>Will it steal my data?</summary>
+          <p>We prefer "borrow indefinitely".</p>
+        </details>
+        <details>
+          <summary>Is this legal?</summary>
+          <p>In most countries.</p>
+        </details>
+        <details>
+          <summary>Why is my antivirus flagging this?</summary>
+          <p>Your antivirus is jealous.</p>
+        </details>
+        <details>
+          <summary>What's the uninstall process?</summary>
+          <p>Lol.</p>
+        </details>
+        <details>
+          <summary>Are you affiliated with any foreign governments?</summary>
+          <p>No comment is not an admission.</p>
+        </details>
+        <details>
+          <summary>Why does it need access to my webcam?</summary>
+          <p>Dark mode rendering engine.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <div class="konami-banner hidden" id="konamiBanner">OK it's definitely a trojan.</div>
+
+  <aside class="cookie-banner hidden" id="cookieBanner">
+    <p>Cookie notice: We already took your cookies.</p>
+    <button id="cookieBtn">Accept (too late)</button>
+  </aside>
+
+  <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
+
+  <div class="modal hidden" id="certModal" aria-hidden="true">
+    <div class="modal-card">
+      <button class="modal-close" id="closeModal" aria-label="Close">x</button>
+      <h4>Certificate Details</h4>
+      <p><strong>Common Name:</strong> notatrojan.horse</p>
+      <p><strong>Issuer:</strong> TrustMeBro Global Root CA</p>
+      <p><strong>Valid From:</strong> 2024-01-01</p>
+      <p><strong>Valid Until:</strong> whenever this bit keeps working</p>
+      <p><strong>Fingerprint:</strong> FA:KE:CE:RT:DA:TA:12:34</p>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <p>© 2024 Definitely Legitimate Software LLC</p>
+    <p>Registered in: <span id="registryFlag">🏳️</span> <span id="registryCountry">Undisclosed Jurisdiction</span></p>
+    <p><a href="privacy-policy.html">Privacy Policy</a> | <a href="terms-of-service.html">Terms of Service</a> | <a href="surrender-your-data.html">Surrender Your Data</a></p>
+    <p>As seen on: FBI Most Wanted, Interpol Watchlist, Reddit r/Malware Hall of Fame</p>
+    <p class="tiny-note">*This is a parody site. No actual malware. Probably. We're comedians not criminals.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

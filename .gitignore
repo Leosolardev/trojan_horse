@@ -1,0 +1,9 @@
+# Generated local previews
+*-preview.png
+
+# macOS
+.DS_Store
+
+# Misc local runtime files
+*.log
+*.pid

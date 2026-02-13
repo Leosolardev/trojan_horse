@@ -1,0 +1,175 @@
+:root {
+  --bg: #f5f8f7;
+  --paper: #ffffff;
+  --ink: #142328;
+  --muted: #4f646c;
+  --line: #d6e3e0;
+  --brand: #007f6d;
+  --accent: #1e5c95;
+  --warn: #a33a3a;
+  --radius: 16px;
+  --shadow: 0 18px 42px rgba(14, 31, 36, 0.1);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+  color: var(--ink);
+  background: radial-gradient(circle at 15% 10%, #edf9f6 0%, transparent 35%),
+              radial-gradient(circle at 85% 15%, #eaf3ff 0%, transparent 38%),
+              var(--bg);
+  min-height: 100vh;
+  padding: 2rem 1.2rem 3rem;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: "Sora", sans-serif;
+  margin: 0;
+}
+
+main {
+  width: min(1020px, 100%);
+  margin: 0 auto;
+}
+
+.topbar,
+.panel,
+.disclaimer,
+footer {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.topbar {
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+.home-link {
+  font-size: 0.85rem;
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.home-link:hover,
+.home-link:focus-visible {
+  text-decoration: underline;
+}
+
+.title-wrap {
+  margin-top: 0.7rem;
+}
+
+.subtitle {
+  margin: 0.45rem 0 0;
+  color: var(--muted);
+}
+
+.meta {
+  margin: 0.5rem 0 0;
+  font-size: 0.84rem;
+  color: #48606b;
+}
+
+.panel {
+  padding: 1rem;
+  margin-bottom: 0.9rem;
+}
+
+.panel h2 {
+  font-size: 1rem;
+  margin-bottom: 0.55rem;
+}
+
+.panel p {
+  margin: 0.45rem 0;
+  line-height: 1.5;
+}
+
+.panel ul {
+  margin: 0.5rem 0 0.4rem;
+  padding-left: 1.2rem;
+}
+
+.panel li {
+  margin-bottom: 0.38rem;
+  line-height: 1.45;
+}
+
+.callout {
+  border: 1px dashed #b8cdcc;
+  border-radius: 10px;
+  background: #f9fffd;
+  padding: 0.7rem;
+  margin-top: 0.6rem;
+}
+
+.warn {
+  color: var(--warn);
+  font-weight: 600;
+}
+
+.checklist {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 0.7rem;
+}
+
+.checklist section {
+  border: 1px solid #d1dfdb;
+  border-radius: 10px;
+  background: #fcfffe;
+  padding: 0.8rem;
+}
+
+.checklist h3 {
+  font-size: 0.95rem;
+  margin-bottom: 0.45rem;
+}
+
+.mono {
+  font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+}
+
+.disclaimer {
+  padding: 1rem;
+  margin-top: 1rem;
+}
+
+footer {
+  margin-top: 1rem;
+  padding: 0.9rem 1rem;
+}
+
+footer p {
+  margin: 0.35rem 0;
+  font-size: 0.85rem;
+  color: #45616a;
+}
+
+footer a {
+  color: var(--accent);
+}
+
+@media (max-width: 720px) {
+  body {
+    padding: 1rem 0.7rem 2rem;
+  }
+
+  .panel,
+  .topbar,
+  .disclaimer,
+  footer {
+    padding: 0.8rem;
+  }
+}
